@@ -1,0 +1,12 @@
+amount=15
+cost=3
+cover=2
+bars=amount//cost#5
+total_cover=bars#7
+total_bars=bars#5
+while(total_cover>=cover):
+    new_bars=total_cover//cover#3
+    rem_cover=total_cover%cover#1
+    total_bars+=new_bars#5+3=8
+    total_cover=rem_cover+new_bars#
+print(total_bars)
